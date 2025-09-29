@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://nye2026.pleasureproductions.com/sitemap.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1

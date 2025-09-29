@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://nye2026.pleasureproductions.com/</loc>
+    <lastmod>2025-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://nye2026.pleasureproductions.com/assets/flyer1.jpg</image:loc>
+      <image:title>New Year's Eve 2026 Main Event Flyer</image:title>
+      <image:caption>New Year's Eve 2026 Karaoke & Dance Party Explosion at Zuhrah Shrine Center</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://nye2026.pleasureproductions.com/assets/flyer2.jpg</image:loc>
+      <image:title>New Year's Eve 2026 Package Details</image:title>
+      <image:caption>Ticket packages and pricing for NYE 2026 event</image:caption>
+    </image:image>
+  </url>
+</urlset>
